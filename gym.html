@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gym Tracker | Login</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="gym.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🏋️ Gym & Calisthenics Tracker</h1>
+    <p class="tagline">Track your workouts. Build discipline. Stay consistent.</p>
+
+    <form action="">
+      <div class="form-control">
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="Enter your username" />
+      </div>
+
+      <div class="form-control">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter your password" />
+      </div>
+
+      <button type="submit" class="btn">Login</button>
+    </form>
+
+    <div class="actions">
+      <button onclick="addWorkout()">➕ Add Workout</button>
+      <button onclick="viewProgress()">📈 View Progress</button>
+    </div>
+  </div>
+
+  <script src="gym.js"></script>
+</body>
+</html>
